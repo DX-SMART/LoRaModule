@@ -24,7 +24,7 @@ Please find your product model below and click the corresponding "Download" link
 | **DX-LR21 & 22** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR21%2622-433Mhz/DX-LR21.22-433Mhz.Development.User.Information.rar) |
 | **DX-LR21 & 22** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR21%2622-900Mhz/DX-LR21.22-900Mhz.Development.User.Information.rar) |
 | **DX-LR30** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR30-433Mhz/DX-LR30-433Mhz.Development.User.Information.rar) |
-| **DX-LR30** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR30-900Mhz/DX-LR30-900Mhz-V2.rar) |
+| **DX-LR30** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR30-900Mhz/DX-LR30-900Mhz-V2.0.rar) |
 | **DX-LR31 & 32** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR31%2632-433Mhz/DX-LR31.32-433Mhz.Development.User.Information.rar) |
 | **DX-LR31 & 32** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR31%2632-900Mhz/DX-LR31.32-900Mhz.Development.User.Information.rar) |
 | **DX-LR35** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR35-900M30S/DX-LR35-900M30S.Development.User.Information.rar) |
