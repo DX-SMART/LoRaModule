@@ -20,7 +20,7 @@ Please find your product model below and click the corresponding "Download" link
 | **DX-LR03** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR03-433Mhz/DX-LR03-433Mhz.Development.User.Information.rar) |
 | **DX-LR03** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR03-900Mhz/DX-LR03-900Mhz.Development.User.Information.rar) |
 | **DX-LR20** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR20-433Mhz/DX-LR20-433Mhz.Development.User.Information.rar) |
-| **DX-LR20** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR20-900Mhz/DX-LR20-900Mhz.Development.User.Information.rar) |
+| **DX-LR20** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR20-900Mhz/DX-LR20-900Mhz-V2.0.rar) |
 | **DX-LR21 & 22** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR21%2622-433Mhz/DX-LR21.22-433Mhz.Development.User.Information.rar) |
 | **DX-LR21 & 22** | 900MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR21%2622-900Mhz/DX-LR21.22-900Mhz.Development.User.Information.rar) |
 | **DX-LR30** | 433MHz | [Download (RAR)](https://github.com/DX-SMART/LoRaModule/releases/download/DX-LR30-433Mhz/DX-LR30-433Mhz.Development.User.Information.rar) |
